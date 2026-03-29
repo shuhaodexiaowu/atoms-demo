@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/projectsidebar.tsx","./src/lib/app-generator.ts","./src/lib/supabase.ts","./src/types/app.ts","./src/views/authview.tsx","./src/views/discoverview.tsx","./src/views/homeview.tsx","./src/views/workspaceview.tsx"],"version":"5.9.3"}
